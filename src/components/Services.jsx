@@ -1,25 +1,25 @@
 import { motion } from 'framer-motion';
-import { FiCode, FiLayout, FiSmartphone, FiDatabase, FiVideo } from 'react-icons/fi';
+import { FiCode,  FiCpu , FiCloud, FiVideo } from 'react-icons/fi';
 
 const Services = () => {
   const services = [
     {
       icon: <FiCode className="text-3xl text-[#52a388]" />,
-      title: "Web Development",
-      description: "Custom websites built with modern technologies like React, Next.js, and Tailwind CSS for optimal performance and user experience.",
-      items: ["React Development", "Responsive Design", "Performance Optimization"]
+      title: "Full-Stack Web Development",
+      description: "Building scalable, responsive, and high-performance web applications using modern JavaScript technologies.",
+      items: ["MERN Stack", "PERN Stack", "Nextjs"]
     },
     {
-      icon: <FiLayout className="text-3xl text-[#52a388]" />,
-      title: "UI/UX Design",
-      description: "Beautiful interfaces designed with user experience in mind, creating intuitive and engaging digital products.",
-      items: ["Wireframing", "Prototyping", "User Testing"]
+      icon: <FiCpu className="text-3xl text-[#52a388]" />,
+      title: "AI Integration & Automation",
+      description: "Integrating AI capabilities and intelligent automation into applications to streamline workflows and improve productivity.",
+      items: ["LLM APIS", "AI Agents", "Workflow Automation" ,"API Integration"]
     },
     {
-      icon: <FiDatabase className="text-3xl text-[#52a388]" />,
-      title: "Backend Development",
-      description: "Robust server-side solutions with proper architecture and database management.",
-      items: ["Express", "Django","Next.js"]
+      icon: <FiCloud className="text-3xl text-[#52a388]" />,
+      title: "Cloud Deployment & DevOps",
+      description: "Deploying, managing, and optimizing web applications with reliable hosting, automated deployment pipelines, and scalable infrastructure.",
+      items: ["Docker", "CI/CD","GitHub Actions","Cloud Hosting · Vercel"]
     },
   ];
 

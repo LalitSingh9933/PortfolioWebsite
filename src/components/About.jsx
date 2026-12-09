@@ -4,7 +4,7 @@ import { FaGraduationCap, FaFigma, FaAndroid } from 'react-icons/fa';
 import { VscVscode } from "react-icons/vsc";
 import { DiMongodb, DiPostgresql } from "react-icons/di";
 import { SiCanva, SiMysql } from "react-icons/si";
-import AboutImage from '../assets/AboutPhoto.png';
+import AboutImage from '../assets/aboutphoto.jpg';
 
 const About = () => {
   const features = [
@@ -16,20 +16,17 @@ const About = () => {
     {
       icon: <FiCode className="text-3xl text-[#52a388]" />,
       title: 'Languages/ DB',
-      description: 'JavaScript, Python, Java, Kotlin, MongoDB, MySQL, PostgreSQL'
+      description: 'JavaScript, TypeScript, Python, Java, MongoDB, MySQL, PostgreSQL'
     },
     {
       icon: <FiLayers className="text-3xl text-[#52a388]" />,
       title: 'Framework/ Libraries',
-      description: 'React, Django, Express, Tailwind, Bootstrap'
+      description: 'React, Nextjs, Django, Express, '
     }
   ];
 
   const tools = [
     { icon: <VscVscode className="text-2xl" />, name: "VS Code" },
-    { icon: <FaFigma className="text-2xl" />, name: "Figma" },
-    { icon: <SiCanva className="text-2xl" />, name: "Canva" },
-    { icon: <FaAndroid className="text-2xl" />, name: "Android Studio" },
     { icon: <DiMongodb className="text-2xl" />, name: "MongoDB" },
     { icon: <SiMysql className="text-2xl" />, name: "MySQL" },
     { icon: <DiPostgresql className="text-2xl" />, name: "PostgreSQL" }
@@ -92,15 +89,14 @@ const About = () => {
             </h3>
 
             <p className="text-lg dark:text-gray-300">
-              I'm a passionate web developer specializing in building modern, responsive websites
-              and web applications. My expertise focuses on creating optimized digital experiences
-              through efficient code and performance-driven solutions.
+              I'm a Full-Stack Developer passionate about building modern, scalable, and high-performance 
+              web applications. I leverage cutting-edge technologies,
+               AI-powered tools, and clean engineering practices to create fast, secure, and accessible digital experiences.
             </p>
 
             <p className="text-lg dark:text-gray-300">
-              With comprehensive knowledge of both frontend and backend technologies, I develop
-              full-stack solutions that combine technical excellence with intuitive user interfaces
-              for seamless web experiences.
+           With expertise across frontend and backend development, I build end-to-end solutions that combine intelligent functionality, optimized architecture, and intuitive user interfaces. My focus is on transforming ideas 
+           into reliable digital products that solve real-world problems.
             </p>
 
             {/* Features */}
@@ -118,7 +114,7 @@ const About = () => {
               ))}
             </div>
 
-            {/* Tools Section */}
+            {/* Tools Section
             <div className="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
               <h4 className="text-xl font-bold dark:text-white mb-4 flex items-center">
                 <FiBook className="mr-2 text-[#52a388]" />
@@ -136,7 +132,7 @@ const About = () => {
                   </motion.div>
                 ))}
               </div>
-            </div>
+            </div> */}
           </motion.div>
         </div>
       </div>

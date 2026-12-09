@@ -64,8 +64,8 @@ const Hero = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="text-lg text-gray-600 dark:text-gray-400 max-w-lg mx-auto"
             >
-              I build high-performance websites and web applications using modern technologies.
-              Specialized in creating fast, responsive, and accessible user experiences.
+           Building the future of the web with modern technologies 
+           and AI-driven innovation. I develop scalable applications, intelligent solutions, and seamless user experiences.
             </motion.p>
 
             <motion.div

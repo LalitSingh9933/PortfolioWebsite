@@ -17,8 +17,8 @@ export default function Homepage() {
       <Navbar />
       <Hero />
       <About />
-      <Services />
       <Project />
+      <Services />
       <Contact />
       <Footer />
       <div className="fixed inset-0 flex items-center justify-center pointer-events-none z-0">
