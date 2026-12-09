@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { FiExternalLink, FiGithub } from 'react-icons/fi';
 import services from '../assets/services.png'
 import note from '../assets/note.webp'
+import narbhan from "../assets/narbhan.png"
 
 const Project = () => {
   const projects = [
@@ -20,6 +21,14 @@ const Project = () => {
       liveUrl: "https://note-app-ho58.vercel.app/",
       codeUrl: "https://github.com/LalitSingh9933/NoteApp.git",
       image: note
+    },
+      {
+       title: "Narbhan Pvt.Ltd",
+      description: "A full-stack note-taking platform built with Next.js, MySQL, and Prisma, featuring rich text editing, secure authentication, and efficient note management with robust Zod validation.",
+      tags: ["Next.js", "TypeScript", "MySQL", "Prisma ORM","Zod","Tailwind CSS"],
+      liveUrl: "#",
+      codeUrl: "https://github.com/LalitSingh9933/NarBhan",
+      image: narbhan
     },
    
     // ... other projects
